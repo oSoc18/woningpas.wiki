@@ -16,6 +16,16 @@ This project used a private blockchain, kaleido, to store data about houses, doc
 
 # Advantages
 
-# Inconvenients
+* Decentralisation. Rather than having all the informations kept on one server, every node has access to the hash of every document uploaded, ensuring transparency between every departement that has a node.
 
-* To provide 
+* This project would help against corruption, via the transparency inherent to the blockchain. Indeed, it suffice to set up a node in the anti corruption departement server to have access to every transactions. This ensure that if someone having access to the document database change a document, that modification is going to be evident as the hash of the modified document and the hash stored on the blockchain would not correspond.
+
+* Lastly, this will facilite information sharing between departements, as every departement will know exactly what all the others departements have access to, facilitating the requests for documents.
+
+# Issues
+
+* To ensure the privacy of the users, the blockchain shouldn't be accessible to everyone. Indeed, even if everything placed on the blockchain was encrypted, it would still possible to reveal personal informations, via the links between those encrypted informations. To solve that issue, we are currently using a middleware API, which itself call the smart contract, rather than allowing the clients direct access to the blockchain. This mean that the decentralisation is not complete as this project still require a centralised database storing the link between the ethereum accounts and the emails, along with the documents themselves.
+
+* An in-house blockchain, even one re-using the open source project kaleido source code require specific knowledge to set up and more importantly maintain.
+
+* It doesn't solve entirely the problem of authenticity of documents, as the blockchain itself would not be visible to the home owners or inspectors, but only to the people with access to a node. This has for effect that the end-users would need to trust the API responses about information on the blockchain rather than check by themselves that information.
