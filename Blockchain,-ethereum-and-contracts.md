@@ -12,7 +12,9 @@ This project used a private blockchain, kaleido, to store data about houses, doc
 
 # Implementation
 
-//TODO
+The flow of mapping is the following : account address to owner object, which contain an address, an array of string of housesId, and finally a mapping between the houseIds and the houses object. Those house objects contains 
+
+//TODO FInish this
 
 # Advantages
 
