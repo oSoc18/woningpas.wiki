@@ -25,3 +25,17 @@ Even using just hashes, would make it possible to retrieve personal informations
 ### Is it important that an user know that we are storing hashes on the blockchain ?
 
 Our project, and oSoc as a whole are pro-open source, believing that open source enhance significantly the value of our work. Indeed, open source is more secure, following Linus's law of "Many eyes make the bugs shallow" and more reusable as everyone can use parts of the code.
+
+As such, we feel it important to let the users know how and why we store their data, including here.
+
+### Would it enhance trust by the users if we made known our use of blockchain to store information ?
+
+Our team is positive that more knowledge about how personal informations are handled can only result in more trust from the wider public. As such the woningpas project as a whole and the oSoc part of it should be a net positive. Netherless, if a way to make the personnal hashes stored on the blockchain disponible to the end user while still ensuring privacy came to light, it should be implemented as soon as possible, as multiple members of our team feels that they would trust the information significantly more if it was the case.
+
+### What would be the consequence of the hacking of the middleware database ?
+
+The information on the blockchain is secure so long the majority of nodes (or whatever amount is needed for consensus) are not compromised. Any hack, so long it is noticed would be easily reversed by having the whole network go back to a block before the hack.
+
+### How many transactions per hours before slowing the blockchain ?
+
+It depend on the consensus type, but all (including the one used by kaleido) but the computer intensive ones (like proof of work) should not consumme such a massive amount of computer power to require anything beyond a normal server.
