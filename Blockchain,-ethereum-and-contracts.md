@@ -2,6 +2,8 @@
 
 This project used a private blockchain, kaleido, to store data about houses, document, owners and the various links between those. This is a major step forward to decentralize informations about houses and facilitate the verification of that data.
 
+We are storing on the kaleido blockchain 
+
 # Glossary
 
 * Blockchain : According to wikipedia, "A blockchain, originally block chain, is a growing list of records, called blocks, which are linked using cryptography". Ethereum is a blockchain-based distributed ledger, that has the double advantage of being open source and being able to support smart contracts, using the solidity language, which is a turing complete language.
@@ -12,9 +14,9 @@ This project used a private blockchain, kaleido, to store data about houses, doc
 
 # Implementation
 
-The flow of mapping is the following : account address to owner object, which contain an address, an array of string of housesId, and finally a mapping between the houseIds and the houses object. Those house objects contains 
+The flow of mapping is the following : account address to owner object, which contain an address, an array of string of housesId, and finally a mapping between the houseIds and the houses object. Those house objects contains multiple informations about the house itself, those being its id, street name, zip code, city and country. To this is added, like for owner, a mapping and an array of string that contains the keys of this mapping. Here, however, the keys do not represent the id of the houses, but rather the id of the documents associated with the house.
 
-//TODO FInish this
+Because of privacy concerns and the current regulations, we choose to adopt a middleware strategy. For this we made a rest API that is the only way for end users to interact with the blockchain itself.
 
 # Advantages
 
