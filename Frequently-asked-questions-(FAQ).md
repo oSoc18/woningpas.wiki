@@ -18,4 +18,10 @@ Our application implemented a middleware API as to enforce a private blockchain.
 
 A private blockchain ensure that no personal informations outside of their owns are accessible to the end-users.
 
-### Why use a private blockchain
+### Why use a private blockchain when we are storing hashes ?
+
+Even using just hashes, would make it possible to retrieve personal informations trough the links between those hashes.
+
+### Is it important that an user know that we are storing hashes on the blockchain ?
+
+Our project, and oSoc as a whole are pro-open source, believing that open source enhance significantly the value of our work. Indeed, open source is more secure, following Linus's law of "Many eyes make the bugs shallow" and more reusable as everyone can use parts of the code.
