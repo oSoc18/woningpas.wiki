@@ -2,7 +2,7 @@
 
 This project used a private blockchain, kaleido, to store data about houses, document, owners and the various links between those. This is a major step forward to decentralize informations about houses and facilitate the verification of that data.
 
-We are storing on the kaleido blockchain 
+We are storing on the kaleido blockchain the metadata (described further in the implementation) of every houses and documents.
 
 # Glossary
 
@@ -14,7 +14,9 @@ We are storing on the kaleido blockchain
 
 # Implementation
 
-The flow of mapping is the following : account address to owner object, which contain an address, an array of string of housesId, and finally a mapping between the houseIds and the houses object. Those house objects contains multiple informations about the house itself, those being its id, street name, zip code, city and country. To this is added, like for owner, a mapping and an array of string that contains the keys of this mapping. Here, however, the keys do not represent the id of the houses, but rather the id of the documents associated with the house.
+The flow of mapping is the following : account address to owner object, which contain an address, an array of string of housesId, and finally a mapping between the houseIds and the houses object. Those house objects contains multiple informations about the house itself, those being its id, street name, zip code, city and country. To this is added, like for owner, a mapping and an array of string that contains the keys of this mapping. Here, however, the keys do not represent the id of the houses, but rather the id of the documents associated with the house. Finally for every document we store its id, when it was added, a boolean to know wether it has been verified yet and finally the hash of the pdf file.
+
+On every documents are two informations that are vital to our implementation. The first is the hash of the pdf document, the second is the status of the file. The status of the file is initially set to false and represent wether that file has been verified yet or not.
 
 Because of privacy concerns and the current regulations, we choose to adopt a middleware strategy. For this we made a rest API that is the only way for end users to interact with the blockchain itself.
 
