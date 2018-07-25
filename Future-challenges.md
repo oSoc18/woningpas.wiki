@@ -11,3 +11,7 @@ This would make it possible to automatically unlock subsidies trough the blockch
 Currently, only the owner can add files, that are afterward validated by the inspector. It would be a quality of life upgrade to give the possibility to inverse the flow, have inspectors to add documents themselves, and have the owners verify them.
 
 What would also be interesting is to have the government itself add the files they currently have on paper, or somewhere on their servers to the blockchain, ensuring that their traces cannot be lost.
+
+## Finding a better way to link accounts to real person
+
+Currently, we are using a simple mongodb database mapping ethereum accounts to emails. While it server our purpose for now, there are multiple way to link a real person to an ethereum account that are currently being developed. As the development of those tools is far from being finished, we didn't explore their integration
