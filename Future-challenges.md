@@ -1,5 +1,13 @@
 # What are the challenges for the future of this project ?
 
-## Add metadata about files
+## Add a form
 
-Adding the possibility for users to file in a structured form, and to store that structured form on the blockchain, either completely or trough a signature. This would make it much easier for inspector to verify data, and would facilitate the switch toward
+It would be interesting to add the possibility for users to file in a structured form, and to store that structured data on the blockchain, either completely or trough a signature. This would make it easier for inspector to verify past or current data, and would facilitate the transition from paper. This would require to create a schema for each document to enforce standardisation, which isn't possible currently as EPC+ is not finished yet.
+
+This would make it possible to automatically unlock subsidies trough the blockchain, by having a smart contract check what the form contains and if necessary allocate subsidies.
+
+## Expand the methods to upload files
+
+Currently, only the owner can add files, that are afterward validated by the inspector. It would be a quality of life upgrade to give the possibility to inverse the flow, have inspectors to add documents themselves, and have the owners verify them.
+
+What would also be interesting is to have the government itself add the files they currently have on paper, or somewhere on their servers to the blockchain, ensuring that their traces cannot be lost.
