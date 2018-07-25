@@ -38,4 +38,4 @@ The information on the blockchain is secure so long the majority of nodes (or wh
 
 ### How many transactions per hours before slowing the blockchain ?
 
-It depend on the consensus type, but all (including the one used by kaleido) but the computer intensive ones (like proof of work) should not consumme such a massive amount of computer power to require anything beyond a normal server.
+It depend on the consensus type, but all (including the one used by kaleido) but the computer intensive ones (like proof of work) should not consume such a massive amount of computer power to require anything beyond a normal server.
