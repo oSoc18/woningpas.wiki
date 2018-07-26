@@ -14,4 +14,8 @@ What would also be interesting is to have the government itself add the files th
 
 ## Finding a better way to link accounts to real person
 
-Currently, we are using a simple mongodb database mapping ethereum accounts to emails. While it server our purpose for now, there are multiple way to link a real person to an ethereum account that are currently being developed. As the development of those tools is far from being finished, we didn't explore their integration
+Currently, we are using a simple mongodb database mapping ethereum accounts to emails. While it server our purpose for now, there are multiple way to link a real person to an ethereum account that are currently being developed. As the development of those tools is far from being finished, we didn't explore their integration.
+
+## Make some files public
+
+Some files, like for exemple mobility certificates could be made public, as their values reside on being used by other people. It would be interesting to see what is possible to make public.
